@@ -1,6 +1,6 @@
 # PACT-Net
 
-> PACT-Net（Prior-guided Adaptive Cross-domain Transfer Network）用于在没有 ASD 情绪标注的条件下，将典型发育儿童（TD）的 EEG 情绪知识迁移到孤独症谱系障碍（ASD）儿童，实现跨人群的 EEG 情绪识别。
+> PACT-Net (Prior-guided Adaptive Cross-domain Transfer Network) is designed to transfer EEG emotion knowledge from typically developing (TD) children to children with autism spectrum disorder (ASD) without ASD emotion labels, enabling cross-population EEG emotion recognition.
 
 ![PACT-Net architecture](./PACT-Net.png)
 
